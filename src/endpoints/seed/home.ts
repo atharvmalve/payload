@@ -24,6 +24,7 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
             url: '/posts',
           },
         },
+        
         {
           link: {
             type: 'custom',
@@ -666,9 +667,9 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
       },
     ],
     meta: {
-      description: 'An open-source website built with Payload and Next.js.',
+      description: 'A modern publishing platform for creating, managing, and scaling educational content. Test editor workflows, SEO tools, publishing pipelines, and content management experiences.',
       image: heroImage.id,
-      title: 'Payload Website Template',
+      title: 'BetterMind Labs Blogs',
     },
     title: 'Home',
   }
